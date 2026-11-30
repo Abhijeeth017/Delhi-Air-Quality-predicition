@@ -115,3 +115,14 @@ Central Pollution Control Board (CPCB), India.
 Kumar, R. P., Prakash, A., Singh, R., & Kumar, P. (2024). *Machine learning-based prediction of hazards fine PM2.5 concentrations: a case study of Delhi, India*. Discover Geoscience, 2, Article 34.
 
 https://doi.org/10.1007/s44288-024-00043-z
+
+## Project Deliverables
+
+### Final Project Report
+The complete project report is available in `FINAL_REPORT.pdf`.
+
+### Research Paper
+The research paper used for this project is available in `Delhi_PM25_research_paper_details.pdf`.
+
+### Project Demonstration Video
+[Watch our project demonstration on YouTube](https://youtu.be/EwsbcxswZHM?si=mAIdCGxQPl38G9Ib).
